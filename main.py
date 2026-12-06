@@ -179,7 +179,31 @@ def edit_expense(expenses):
 
     except ValueError:
         print("Please enter valid details!")
+    # Show monthly spending report
+def monthly_report(expenses):
+    print("\n====== MONTHLY SPENDING REPORT ======")
 
+    monthly_totals = {}
+
+    for expense in expenses:
+
+        # Check whether the expense has a date
+        if len(expense) > 3:
+
+            month = expense[3][:7]
+            amount = expense[2]
+
+            if month in monthly_totals:
+                monthly_totals[month] += amount
+            else:
+                monthly_totals[month] = amount
+
+    if not monthly_totals:
+        print("No dated expenses available.")
+        return
+
+    for month, amount in sorted(monthly_totals.items()):
+        print(month, ": Rs.", amount)
 # Main program
 def main():
 
@@ -197,9 +221,10 @@ def main():
         print("3. Show Total Spending")
         print("4. Delete Expense")
         print("5. Edit Expense")
-        print("6. Exit")
+        print("6. Monthly Spending Report")
+        print("7. Exit")
 
-        choice = input("Enter your choice (1-5): ")
+        choice = input("Enter your choice (1-7): ")
 
         if choice == "1":
             add_expense(expenses)
@@ -216,6 +241,9 @@ def main():
             edit_expense(expenses)
 
         elif choice == "6":
+            monthly_report(expenses)
+
+        elif choice == "7":
             print("Thank you for using Expense Tracker!")
             break
 
