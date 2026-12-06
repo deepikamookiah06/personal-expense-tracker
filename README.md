@@ -1,38 +1,29 @@
 # 💰 Personal Expense Tracker
 
-A beginner-friendly Python application that helps users manage daily expenses, monitor spending habits, and generate category-wise spending reports.
+A Python-based Personal Expense Tracker with both a command-line interface and a graphical user interface (GUI). It helps users manage daily expenses, monitor monthly budgets, and understand their spending habits.
 
 ## ✨ Features
 
-- Add daily expenses with category, name, and amount
-- View all recorded expenses
-- Calculate total spending
-- Generate category-wise spending reports
-- Save expense records using JSON
-- Automatically load previously saved expenses
-- Validate user input and handle errors
+- Add, view, edit, and delete expenses
+- Date-wise expense tracking
+- Search expenses by name or category
+- Filter expenses by date
+- Monthly spending reports
+- Category-wise spending analysis with pie charts
+- Set a monthly budget
+- Automatic budget-exceeded alerts
+- Visual monthly budget progress bar
+- Export expense records to CSV
+- Store expense data locally using JSON files
 
 ## 🛠️ Technologies Used
 
 - Python
-- JSON
-- Git
-- GitHub
-- Visual Studio Code
-
-## 🚀 How to Run
-
-1. Install Python on your computer.
-2. Clone this repository:
-   ```bash
-   git clone https://github.com/deepikamookiah06/personal-expense-tracker.git
-   ```
-3. Open the project folder in VS Code.
-4. Open the terminal.
-5. Run the application:
-   ```bash
-   py main.py
-   ```
+- Tkinter – Graphical User Interface
+- Matplotlib – Expense charts
+- JSON – Local data storage
+- CSV – Expense export
+- Git and GitHub – Version control
 
 ## 📂 Project Structure
 
@@ -40,28 +31,64 @@ A beginner-friendly Python application that helps users manage daily expenses, m
 personal-expense-tracker/
 │
 ├── main.py
+├── gui.py
 ├── README.md
-└── .gitignore
+├── .gitignore
+├── expenses.json
+├── budget.json
+└── expenses_export.csv
 ```
 
-**Note:** `expenses.json` is generated locally when you add expenses. It is excluded from Git to protect personal spending data.
+Note: Personal data files are excluded from GitHub using `.gitignore`.
 
-## 📚 Learning Outcomes
+## 🚀 Getting Started
 
-- Python fundamentals
-- Lists and loops
-- Conditional statements
-- Functions
-- Exception handling
-- File handling
-- JSON data storage
-- Git and GitHub basics
+### 1. Clone the repository
 
-## 👩‍💻 Author
+```bash
+git clone https://github.com/deepikamookiah06/personal-expense-tracker.git
+```
 
-Developed as a Python learning and portfolio project.
+### 2. Open the project folder
 
-**GitHub:** [deepikamookiah06](https://github.com/deepikamookiah06)
+```bash
+cd personal-expense-tracker
+```
+
+### 3. Install the required library
+
+```bash
+py -m pip install matplotlib
+```
+
+### 4. Run the application
+
+**Graphical User Interface:**
+
+```bash
+py gui.py
+```
+
+**Command-Line Interface:**
+
+```bash
+py main.py
+```
+
 ## 📸 Application Preview
 
 ![Personal Expense Tracker](expense-tracker.png)
+
+## 🔒 Data Privacy
+
+Expense records, monthly budget information, and CSV exports are stored locally. These personal data files are excluded from Git tracking.
+
+## 👩‍💻 Author
+
+**Deepika Mookiah**
+
+GitHub: [@deepikamookiah06](https://github.com/deepikamookiah06)
+
+---
+
+*Built with Python to encourage smarter spending and better financial habits.* 💜
