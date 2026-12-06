@@ -1,62 +1,64 @@
+# 💰 Personal Expense Tracker
 
-# Personal Expense Tracker
+A beginner-friendly Python application that helps users manage daily expenses, monitor spending habits, and generate category-wise spending reports.
 
-A Python-based application that helps users record daily expenses, organize spending by category, and track their total expenditure.
+## ✨ Features
 
-## Features
-
-- Add daily expenses
-- Categorize expenses (Food, Travel, Shopping, etc.)
+- Add daily expenses with category, name, and amount
 - View all recorded expenses
 - Calculate total spending
 - Generate category-wise spending reports
-- Save expense records permanently
-- Load previously saved expenses
-- Handle invalid user input
+- Save expense records using JSON
+- Automatically load previously saved expenses
+- Validate user input and handle errors
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - JSON
+- Git
+- GitHub
 - Visual Studio Code
 
-## Project Structure
+## 🚀 How to Run
+
+1. Install Python on your computer.
+2. Clone this repository:
+   ```bash
+   git clone https://github.com/deepikamookiah06/personal-expense-tracker.git
+   ```
+3. Open the project folder in VS Code.
+4. Open the terminal.
+5. Run the application:
+   ```bash
+   py main.py
+   ```
+
+## 📂 Project Structure
 
 ```text
-Personal-Expense-Tracker/
+personal-expense-tracker/
 │
 ├── main.py
-├── expenses.json
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-## How to Run
+**Note:** `expenses.json` is generated locally when you add expenses. It is excluded from Git to protect personal spending data.
 
-1. Install Python.
-2. Open this folder in Visual Studio Code.
-3. Open the terminal.
-4. Run the following command:
+## 📚 Learning Outcomes
 
-```bash
-py main.py
-```
-
-## Data Storage
-
-Expense information is stored in a JSON file named `expenses.json`.
-
-The application automatically loads previously saved expenses when it starts.
-
-## Learning Outcomes
-
-- Python variables and data types
+- Python fundamentals
 - Lists and loops
 - Conditional statements
 - Functions
 - Exception handling
 - File handling
 - JSON data storage
+- Git and GitHub basics
 
-## Author
+## 👩‍💻 Author
 
 Developed as a Python learning and portfolio project.
+
+**GitHub:** [deepikamookiah06](https://github.com/deepikamookiah06)
