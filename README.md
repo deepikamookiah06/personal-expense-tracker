@@ -62,3 +62,6 @@ personal-expense-tracker/
 Developed as a Python learning and portfolio project.
 
 **GitHub:** [deepikamookiah06](https://github.com/deepikamookiah06)
+## 📸 Application Preview
+
+![Personal Expense Tracker](expense-tracker.png)
